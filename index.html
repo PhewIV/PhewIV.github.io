@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeRees Clark | Data Scientist</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#c9d1d9;--muted:#8b949e;--accent:#3fb950}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font-family:"Courier New",Courier,"Lucida Console",monospace;line-height:1.7}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:100;background:rgba(13,17,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:960px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:0 1.25rem;min-height:60px}
+.logo{color:var(--accent);font-weight:bold}
+.menu{display:flex;list-style:none;gap:.5rem}
+.menu>li{position:relative}
+.menu>li>a,.menu>li>button{display:block;background:none;border:0;color:var(--text);font:inherit;padding:.9rem 1rem;cursor:pointer}
+.menu>li>a:hover,.menu>li>button:hover{color:var(--accent)}
+.dropdown{display:none;position:absolute;top:100%;left:0;min-width:230px;list-style:none;background:var(--panel);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.5);overflow:hidden}
+.dropdown a{display:block;padding:.65rem 1rem;color:var(--muted);font-size:.9rem}
+.dropdown a:hover{background:var(--line);color:var(--accent)}
+.has-dd:hover .dropdown,.has-dd.open .dropdown{display:block}
+.toggle{display:none;background:none;border:1px solid var(--line);color:var(--text);font:inherit;padding:.3rem .7rem;border-radius:4px;cursor:pointer}
+.hero{max-width:960px;margin:auto;padding:6rem 1.25rem 5rem}
+.hero small{color:var(--accent)}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.2;margin:.5rem 0 1rem}
+.cursor{display:inline-block;width:.6ch;background:var(--accent);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p{max-width:60ch;color:var(--muted);font-size:1.05rem}
+.btn{display:inline-block;margin-top:1.8rem;border:1px solid var(--accent);color:var(--accent);padding:.7rem 1.4rem;border-radius:4px}
+.btn:hover{background:var(--accent);color:var(--bg)}
+section{max-width:960px;margin:auto;padding:3rem 1.25rem;border-top:1px solid var(--line)}
+h2{color:var(--accent);margin-bottom:1rem;font-size:1.4rem}
+h2::before{content:"> "}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.2rem;transition:.2s}
+.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.card p{color:var(--muted);font-size:.9rem}
+footer{border-top:1px solid var(--line);background:var(--panel);text-align:center;padding:2.5rem 1.25rem}
+footer a{color:var(--accent);margin:0 1rem;border-bottom:1px dashed var(--accent)}
+footer p{color:var(--muted);margin-top:1rem;font-size:.85rem}
+@media(max-width:700px){
+.toggle{display:block}
+.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
+.menu.show{display:flex}
+.menu>li>a,.menu>li>button{width:100%;text-align:left;padding:1rem 1.25rem}
+.dropdown{position:static;border:0;border-radius:0;box-shadow:none}
+.has-dd:hover .dropdown{display:none}
+.has-dd.open .dropdown{display:block}
+.dropdown a{padding-left:2.2rem}
+.hero{padding:4rem 1.25rem 3rem}
+}
+</style>
+</head>
+<body>
+<nav><div class="bar">
+<a class="logo" href="#home">~/derees.clark</a>
+<button class="toggle" id="toggle" aria-label="Menu">&#9776;</button>
+<ul class="menu" id="menu">
+<li><a href="#home">Home</a></li>
+<li class="has-dd" id="dd"><button id="ddBtn" aria-haspopup="true">Projects &#9662;</button>
+<ul class="dropdown">
+<li><a href="project1.html">01 Churn Prediction</a></li>
+<li><a href="project2.html">02 Demand Forecasting</a></li>
+<li><a href="project3.html">03 NLP Sentiment Engine</a></li>
+<li><a href="project4.html">04 Recommender System</a></li>
+<li><a href="project5.html">05 Anomaly Detection</a></li>
+</ul></li>
+<li><a href="#about">About</a></li>
+</ul></div></nav>
+
+<header class="hero" id="home">
+<small>$ whoami</small>
+<h1>DeRees Clark, Data Scientist<span class="cursor">&nbsp;</span></h1>
+<p>I turn messy data into decisions. Five years building machine learning models, forecasting systems and analytics pipelines that cut costs and grow revenue.</p>
+<a class="btn" href="#about">Read more</a>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p style="color:var(--muted);max-width:65ch">I specialize in Python, SQL, statistics and MLOps. I enjoy clear experiments, reproducible code and explaining results to non-technical teams. Based in Provo, Utah, and open to new opportunities.</p>
+<div class="grid" style="margin-top:1.5rem">
+<div class="card"><h3>Languages</h3><p>Python, SQL, R</p></div>
+<div class="card"><h3>ML</h3><p>scikit-learn, PyTorch, XGBoost</p></div>
+<div class="card"><h3>Tools</h3><p>Airflow, Docker, AWS, Tableau</p></div>
+</div>
+</section>
+
+<footer id="contact">
+<a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+<p>&copy; 2026 DeRees Clark.</p>
+</footer>
+
+<script>
+const dd=document.getElementById('dd'),menu=document.getElementById('menu');
+document.getElementById('ddBtn').addEventListener('click',e=>{e.stopPropagation();dd.classList.toggle('open')});
+document.getElementById('toggle').addEventListener('click',()=>menu.classList.toggle('show'));
+document.addEventListener('click',e=>{if(!dd.contains(e.target))dd.classList.remove('open')});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('show')));
+</script>
+</body>
+</html>
